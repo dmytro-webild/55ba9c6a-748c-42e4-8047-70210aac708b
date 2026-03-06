@@ -53,7 +53,7 @@ export default function LandingPage() {
           background={{ variant: "plain" }}
           leftCarouselItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-modern-sleek-website-interface-showcas-1772767675271-676df695.png",              imageAlt: "Modern tech startup website design"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-modern-sleek-website-interface-showcas-1772767675271-676df695.png?_wi=1",              imageAlt: "Modern tech startup website design"
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-business-saas-platform-dashboard-with--1772767674991-264088c6.png",              imageAlt: "Professional SaaS dashboard interface"
@@ -62,12 +62,12 @@ export default function LandingPage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-mobile-first-responsive-website-design-1772767688615-41bd0f33.png",              imageAlt: "Responsive mobile-first web design"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/an-e-commerce-website-with-a-sophisticat-1772767675564-d1cb232d.png",              imageAlt: "E-commerce website with elegant design"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/an-e-commerce-website-with-a-sophisticat-1772767675564-d1cb232d.png?_wi=1",              imageAlt: "E-commerce website with elegant design"
             },
           ]}
           rightCarouselItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/an-e-commerce-website-with-a-sophisticat-1772767675564-d1cb232d.png",              imageAlt: "E-commerce website showcase"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/an-e-commerce-website-with-a-sophisticat-1772767675564-d1cb232d.png?_wi=2",              imageAlt: "E-commerce website showcase"
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-corporate-website-landing-page-with-he-1772767675438-58f991d5.png",              imageAlt: "Corporate website landing page"
@@ -76,7 +76,7 @@ export default function LandingPage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-creative-agency-website-with-bold-typo-1772767675233-c6fd1720.png",              imageAlt: "Creative agency portfolio site"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-modern-sleek-website-interface-showcas-1772767675271-676df695.png",              imageAlt: "Tech startup interface design"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-modern-sleek-website-interface-showcas-1772767675271-676df695.png?_wi=2",              imageAlt: "Tech startup interface design"
             },
           ]}
           carouselPosition="right"
@@ -110,13 +110,13 @@ export default function LandingPage() {
           tagIcon={CheckCircle}
           features={[
             {
-              title: "Strategy-Driven Design",              description: "Every pixel serves a purpose. We align design with your business goals to maximize conversions and user engagement.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-professional-business-consultant-analy-1772767675330-a8fa8f19.png",              imageAlt: "Business strategy and growth metrics"
+              title: "Strategy-Driven Design",              description: "Every pixel serves a purpose. We align design with your business goals to maximize conversions and user engagement.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-professional-business-consultant-analy-1772767675330-a8fa8f19.png?_wi=1",              imageAlt: "Business strategy and growth metrics"
             },
             {
-              title: "Custom Web Development",              description: "Tailored solutions built with modern technologies. Fast, scalable, and designed to grow with your business.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-web-designer-working-on-a-laptop-creat-1772767674797-e9edd024.png",              imageAlt: "Professional web designer at work"
+              title: "Custom Web Development",              description: "Tailored solutions built with modern technologies. Fast, scalable, and designed to grow with your business.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-web-designer-working-on-a-laptop-creat-1772767674797-e9edd024.png?_wi=1",              imageAlt: "Professional web designer at work"
             },
             {
-              title: "Digital Marketing Integration",              description: "Websites built for visibility. SEO optimization, analytics tracking, and conversion funnels are built in from day one.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-digital-marketing-team-collaborating-a-1772767674663-f031f624.png",              imageAlt: "Digital marketing team collaboration"
+              title: "Digital Marketing Integration",              description: "Websites built for visibility. SEO optimization, analytics tracking, and conversion funnels are built in from day one.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-digital-marketing-team-collaborating-a-1772767674663-f031f624.png?_wi=1",              imageAlt: "Digital marketing team collaboration"
             },
             {
               title: "Proven Results",              description: "Our clients see real results. Average increase in leads, improved conversion rates, and measurable business growth.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-successful-business-owner-celebrating--1772767674644-6eead39f.png",              imageAlt: "Business success and growth celebration"
@@ -138,19 +138,19 @@ export default function LandingPage() {
           products={[
             {
               id: "1",              brand: "Premium Service",              name: "Website Design & Development",              price: "Custom Quote",              rating: 5,
-              reviewCount: "120+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-web-designer-working-on-a-laptop-creat-1772767674797-e9edd024.png",              imageAlt: "Website design and development service"
+              reviewCount: "120+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-web-designer-working-on-a-laptop-creat-1772767674797-e9edd024.png?_wi=2",              imageAlt: "Website design and development service"
             },
             {
               id: "2",              brand: "Digital Marketing",              name: "SEO & Performance Marketing",              price: "Custom Quote",              rating: 5,
-              reviewCount: "95+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-digital-marketing-team-collaborating-a-1772767674663-f031f624.png",              imageAlt: "Digital marketing and SEO service"
+              reviewCount: "95+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-digital-marketing-team-collaborating-a-1772767674663-f031f624.png?_wi=2",              imageAlt: "Digital marketing and SEO service"
             },
             {
               id: "3",              brand: "Growth Focused",              name: "E-Commerce Solutions",              price: "Custom Quote",              rating: 5,
-              reviewCount: "85+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-high-converting-e-commerce-store-homep-1772767682282-1de01a40.png",              imageAlt: "E-commerce solutions service"
+              reviewCount: "85+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-high-converting-e-commerce-store-homep-1772767682282-1de01a40.png?_wi=1",              imageAlt: "E-commerce solutions service"
             },
             {
               id: "4",              brand: "Strategic Consulting",              name: "Digital Strategy & Consulting",              price: "Custom Quote",              rating: 5,
-              reviewCount: "110+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-professional-business-consultant-analy-1772767675330-a8fa8f19.png",              imageAlt: "Digital strategy consultation service"
+              reviewCount: "110+",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-professional-business-consultant-analy-1772767675330-a8fa8f19.png?_wi=2",              imageAlt: "Digital strategy consultation service"
             },
           ]}
           gridVariant="two-columns-alternating-heights"
@@ -171,7 +171,7 @@ export default function LandingPage() {
               id: "1",              category: "SaaS",              title: "Project Management Platform Redesign",              excerpt: "Increased user engagement by 45% through strategic UX improvements and modern interface design for a leading productivity tool.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-beautiful-saas-product-website-for-a-p-1772767675605-0f0941ad.png",              imageAlt: "Project management platform redesign",              authorName: "Prada Digital Team",              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/professional-headshot-of-a-confident-bus-1772767673783-5b092682.png",              date: "Jan 2025"
             },
             {
-              id: "2",              category: "E-Commerce",              title: "Sustainable Fashion E-Commerce Launch",              excerpt: "Built a high-converting store that increased first-year revenue by $500K through optimized user experience and seamless checkout.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-high-converting-e-commerce-store-homep-1772767682282-1de01a40.png",              imageAlt: "E-commerce fashion store launch",              authorName: "Prada Digital Team",              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/professional-headshot-of-a-successful-fe-1772767674329-12a22d1c.png",              date: "Dec 2024"
+              id: "2",              category: "E-Commerce",              title: "Sustainable Fashion E-Commerce Launch",              excerpt: "Built a high-converting store that increased first-year revenue by $500K through optimized user experience and seamless checkout.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-high-converting-e-commerce-store-homep-1772767682282-1de01a40.png?_wi=2",              imageAlt: "E-commerce fashion store launch",              authorName: "Prada Digital Team",              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/professional-headshot-of-a-successful-fe-1772767674329-12a22d1c.png",              date: "Dec 2024"
             },
             {
               id: "3",              category: "Health & Wellness",              title: "Fitness Coaching Platform Development",              excerpt: "Created a custom coaching platform that generated 200+ qualified leads in the first quarter and streamlined client management.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/a-wellness-and-fitness-coaching-website--1772767677359-64b880df.png",              imageAlt: "Fitness coaching platform development",              authorName: "Prada Digital Team",              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AYRczrLNdpiFfxzAseGwaKJUKm/professional-headshot-of-a-tech-startup--1772767674349-0d8ca5a8.png",              date: "Nov 2024"
